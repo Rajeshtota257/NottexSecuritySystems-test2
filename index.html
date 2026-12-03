@@ -1,1347 +1,550 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Nottex Security Systems — CCTV & Security Solutions</title>
-  <meta name="description" content="Nottex Security Systems — CCTV installation, alarms, AMC and 24/7 support.">
-
-  <!-- Google Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nottex Security Systems — CCTV, Security Alarms, Installation &amp; AMC Support</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D97706',
+        'success': '#15803D',
+        'warning': '#B45309',
+        'light-primary': '#003B1B',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#14532D',
+        'light-on-primary-container': '#87C695',
+        'light-secondary': '#904D00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FE932C',
+        'light-on-secondary-container': '#663500',
+        'light-tertiary': '#591D28',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#75333E',
+        'light-on-tertiary-container': '#F79EAA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F8FAF4',
+        'light-on-background': '#191C19',
+        'light-surface': '#F8FAF4',
+        'light-surface-dim': '#D8DBD5',
+        'light-surface-bright': '#F8FAF4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F4EE',
+        'light-surface-container': '#ECEFE9',
+        'light-surface-container-high': '#E7E9E3',
+        'light-surface-container-highest': '#E1E3DD',
+        'light-on-surface': '#191C19',
+        'light-surface-variant': '#DCE5DA',
+        'light-on-surface-variant': '#404941',
+        'light-outline': '#717970',
+        'light-outline-variant': '#C0C9BE',
+        'light-inverse-surface': '#2E312D',
+        'light-inverse-on-surface': '#EFF2EB',
+        'light-inverse-primary': '#96D5A3',
+        'dark-primary': '#96D5A3',
+        'dark-on-primary': '#00391A',
+        'dark-primary-container': '#14532D',
+        'dark-on-primary-container': '#87C695',
+        'dark-secondary': '#FFB77D',
+        'dark-on-secondary': '#4D2600',
+        'dark-secondary-container': '#D97707',
+        'dark-on-secondary-container': '#3C1C00',
+        'dark-tertiary': '#FFB2BB',
+        'dark-on-tertiary': '#571C27',
+        'dark-tertiary-container': '#75333E',
+        'dark-on-tertiary-container': '#F79EAA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#111411',
+        'dark-on-background': '#E1E3DD',
+        'dark-surface': '#111411',
+        'dark-surface-dim': '#111411',
+        'dark-surface-bright': '#373A36',
+        'dark-surface-container-lowest': '#0C0F0C',
+        'dark-surface-container-low': '#191C19',
+        'dark-surface-container': '#1D201D',
+        'dark-surface-container-high': '#272B27',
+        'dark-surface-container-highest': '#323632',
+        'dark-on-surface': '#E1E3DD',
+        'dark-surface-variant': '#404941',
+        'dark-on-surface-variant': '#C0C9BE',
+        'dark-outline': '#8A9389',
+        'dark-outline-variant': '#404941',
+        'dark-inverse-surface': '#E1E3DD',
+        'dark-inverse-on-surface': '#2E312D',
+        'dark-inverse-primary': '#2E6A41',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '56px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Rubik"', 'sans-serif'],
+        'label': ['"Rubik"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&amp;family=Rubik:wght@400;500&amp;family=Source+Code+Pro:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
-    /* =========================
-       Variables & base resets
-       ========================= */
-    :root{
-      --primary:#003366;
-      --accent:#ff7b00;
-      --success:#008000;
-      --nav-height:68px;
-      --max-width:1200px;
-      --glass: rgba(255,255,255,0.06);
-      --soft-blue-1: #e8f1ff;
-      --soft-blue-2: #ffffff;
-      --muted:#6b7280;
-      --card-bg: rgba(255,255,255,0.95);
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
     }
-    *{box-sizing:border-box}
-    html,body{height:100%;margin:0;background:linear-gradient(120deg,var(--soft-blue-1),var(--soft-blue-2));font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.45;color:#0f1724;-webkit-font-smoothing:antialiased}
-    a{color:inherit}
-    img{display:block;max-width:100%;height:auto}
-    button{font-family:inherit}
-    .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-
-    /* =========================
-       NAV
-       ========================= */
-    header{position:fixed;left:0;right:0;top:0;z-index:1200}
-    .nav-inner{
-      height:var(--nav-height);
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:12px;
-      padding:0 18px;
-      background:rgba(255,255,255,0.86);
-      backdrop-filter: blur(6px);
-      border-bottom:1px solid rgba(0,0,0,0.06);
-    }
-    .brand{display:flex;align-items:center;gap:12px}
-    .brand .logo{
-      width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,var(--primary),#072033);display:grid;place-items:center;color:#fff;font-weight:800;font-size:18px;box-shadow:0 6px 18px rgba(2,10,23,0.08)
-    }
-    .brand h1{font-size:16px;margin:0;color:var(--primary);font-weight:800}
-    nav{display:flex;align-items:center;gap:8px}
-    .menu{display:flex;gap:18px;list-style:none;margin:0;padding:0}
-    .menu a{display:inline-block;padding:8px 6px;text-decoration:none;border-radius:8px;font-weight:600;color:var(--muted)}
-    .menu a:hover,.menu a.active{color:var(--primary);background:rgba(0,51,102,0.04)}
-    .cta-compact{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;padding:8px 12px;border-radius:10px;font-weight:800;text-decoration:none;box-shadow:0 8px 26px rgba(255,123,0,0.12)}
-    /* hamburger */
-    .hamburger{display:none;border:0;background:transparent;padding:8px;border-radius:8px}
-    .hamburger svg{width:22px;height:22px;color:var(--primary)}
-    .mobile-menu{display:none;position:absolute;left:12px;right:12px;top:calc(var(--nav-height) + 12px);background:var(--card-bg);padding:12px;border-radius:10px;box-shadow:0 14px 40px rgba(2,10,23,0.08)}
-
-    /* skip link */
-    .skip-link{position:absolute;left:8px;top:8px;background:#000;color:#fff;padding:6px 10px;border-radius:6px;z-index:1300;transform:translateY(-120%);transition:transform .18s}
-    .skip-link:focus{transform:translateY(0)}
-
-    main{padding-top:calc(var(--nav-height) + 18px)}
-    .section{max-width:var(--max-width);margin:28px auto;padding:0 18px}
-
-    /* =========================
-       HOME
-       ========================= */
-    #home{
-      max-width:var(--max-width);
-      margin:18px auto;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:20px;
-      padding:28px;
-      border-radius:12px;
-      background:linear-gradient(180deg, rgba(255,255,255,0.98) 0%, rgba(244,249,255,0.95) 100%);
-      color:#072033;
-      box-shadow:0 12px 40px rgba(2,10,23,0.06);
-      border:1px solid rgba(2,10,23,0.04);
-      position:relative;
-      overflow:visible;
-    }
-
-    /* Floating badges inside home */
-    .home-float-badges{
-      position:absolute;
-      left:18px;
-      top:18px;
-      display:flex;
-      gap:10px;
-      z-index:10;
-    }
-    .home-float-badges .hb{
-      background:rgba(0,51,102,0.05);
-      padding:6px 10px;border-radius:999px;font-weight:800;color:var(--primary);font-size:13px;backdrop-filter:blur(4px);
-      box-shadow:0 8px 16px rgba(3,37,66,0.04);
-      transform-origin:center;
-      animation:badgeFloat 3.6s ease-in-out infinite;
-    }
-    .home-float-badges .hb:nth-child(2){animation-delay:.25s}
-    .home-float-badges .hb:nth-child(3){animation-delay:.5s}
-
-    @keyframes badgeFloat {
-      0%{ transform:translateY(0) }
-      50%{ transform:translateY(-8px) }
-      100%{ transform:translateY(0) }
-    }
-
-    /* Avatar / profile cards */
-    .avatar-btn{
-      width:140px;height:140px;border-radius:50%;overflow:hidden;border:4px solid rgba(2,10,23,0.06);
-      background:linear-gradient(135deg, rgba(255,255,255,0.9), rgba(245,249,255,0.95));
-      display:inline-grid;place-items:center;cursor:pointer;
-      box-shadow:0 6px 20px rgba(2,10,23,0.06);
-      transition:transform .45s cubic-bezier(.2,.9,.3,1), box-shadow .35s;
-      flex-shrink:0;
-    }
-    .avatar-btn img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
-    .avatar-btn:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 20px 40px rgba(2,10,23,0.08)}
-    .avatar-btn:hover img{transform:scale(1.03)}
-    .avatar-btn:focus{outline:3px solid rgba(0,51,102,0.12);outline-offset:6px}
-
-    /* Center content */
-    .home-center{flex:1 1 560px;max-width:640px;text-align:center;padding:6px 18px}
-    .home-center h1{font-size:32px;margin:8px 0 6px;letter-spacing:0.2px}
-    .home-center .primary-text{color:var(--primary);font-weight:900}
-    .home-center h2{font-size:16px;color:var(--primary);margin:8px 0 14px;font-weight:600}
-    .home-center p{color:#234; margin:0 0 18px}
-    .btn-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-    .cta{background:var(--accent);color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:800;box-shadow:0 8px 20px rgba(255,123,0,0.12);transition:transform .18s}
-    .cta:hover{transform:translateY(-3px)}
-    .secondary{background:transparent;color:var(--primary);padding:10px 14px;border-radius:10px;border:1px solid rgba(0,51,102,0.08)}
-
-    .home-badges{display:flex;gap:12px;justify-content:center;margin-top:16px;flex-wrap:wrap}
-    .badge{background:rgba(0,51,102,0.06);padding:6px 10px;border-radius:999px;font-weight:700;color:var(--primary);font-size:13px}
-
-    /* =========================
-       MODAL (founder / gallery)
-       ========================= */
-    .modal {
-      position:fixed;inset:0;display:none;align-items:center;justify-content:center;
-      background:rgba(2,8,16,0.5);z-index:1500;padding:20px;
-    }
-    .modal[aria-hidden="false"]{display:flex}
-    .modal-card{
-      width:100%;max-width:920px;border-radius:12px;background:#fff;overflow:hidden;
-      display:grid;grid-template-columns:360px 1fr;gap:0;box-shadow:0 20px 60px rgba(2,10,23,0.12)
-    }
-    .modal-media{background:#0b1b2a;display:flex;align-items:center;justify-content:center;padding:18px}
-    .modal-media img{width:100%;height:auto;max-height:640px;object-fit:cover;border-radius:6px}
-    .modal-body{padding:20px;display:flex;flex-direction:column;gap:10px}
-    .modal-title{font-size:20px;font-weight:800;color:#072033}
-    .modal-role{font-size:14px;color:#444}
-    .modal-bio{color:#333;font-size:15px;line-height:1.45;margin-top:8px}
-    .modal-actions{margin-top:auto;display:flex;gap:10px}
-    .action-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:700}
-    .action-call{background:linear-gradient(90deg,#ff4d4d,#ff7b00);color:#fff}
-    .action-wa{background:#25D366;color:#fff}
-    .action-mail{background:#0b74da;color:#fff}
-    .modal-close{position:absolute;right:18px;top:18px;background:transparent;border:none;font-size:22px;color:#fff;cursor:pointer}
-
-    /* =========================
-       Gallery / rest of page basics
-       ========================= */
-    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
-    .gallery img{height:160px;object-fit:cover;border-radius:10px;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.06)}
-    footer{background:linear-gradient(90deg, rgba(0,51,102,0.95), rgba(0,34,68,0.95));color:#fff;padding:28px;text-align:center;border-top:1px solid rgba(255,255,255,0.02)}
-
-    /* Floating WhatsApp CTA with pulse */
-    .whatsapp-fab{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:12px 14px;border-radius:999px;font-weight:800;box-shadow:0 12px 30px rgba(37,211,102,.18);z-index:1400}
-    .whatsapp-fab::after{content:'';position:absolute;inset:auto;right:-6px;bottom:-6px;width:48px;height:48px;border-radius:50%;background:rgba(37,211,102,0.12);animation:pulse 2.6s infinite}
-    @keyframes pulse{0%{transform:scale(.9);opacity:1}70%{transform:scale(1.6);opacity:0}100%{opacity:0}}
-
-    /* =========================
-       FLOATING REVIEWS (auto-rotating)
-       ========================= */
-    .floating-reviews{
-      position:fixed;
-      left:12px;
-      bottom:120px;
-      width:220px;
-      background:linear-gradient(180deg, rgba(255,255,255,0.98), rgba(245,249,255,0.9));
-      backdrop-filter:blur(6px);
-      padding:12px;
-      border-radius:12px;
-      box-shadow:0 18px 40px rgba(2,10,23,0.08);
-      font-size:14px;
-      z-index:1400;
-      overflow:hidden;
-    }
-    .floating-reviews h4{margin:0 0 6px;font-size:15px;color:var(--primary)}
-    .review-rotator{height:56px;position:relative}
-    .review-rotator .rev{
-      position:absolute;left:0;right:0;top:0;opacity:0;padding-right:6px;transition:opacity .35s ease;
-      color:#123;line-height:1.25;font-weight:600;font-size:14px;
-    }
-    .review-rotator .rev.active{opacity:1}
-
-    /* small dots indicator */
-    .review-dots{display:flex;gap:6px;margin-top:8px;justify-content:center}
-    .review-dots button{width:8px;height:8px;border-radius:50%;background:rgba(2,10,23,0.12);border:none}
-    .review-dots button.active{background:var(--primary)}
-
-    /* =========================
-       FLOATING CLIENTS (icon + text slideshow)
-       ========================= */
-    .floating-clients{
-      position:fixed;
-      right:12px;
-      bottom:120px;
-      width:180px;
-      background:linear-gradient(180deg, rgba(255,255,255,0.98), rgba(245,249,255,0.92));
-      backdrop-filter:blur(6px);
-      padding:12px;
-      border-radius:12px;
-      box-shadow:0 18px 40px rgba(2,10,23,0.08);
-      font-size:14px;
-      z-index:1400;
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      overflow:hidden;
-    }
-    .clients-track{display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center;height:64px;position:relative}
-    .client-item{position:absolute;left:0;right:0;top:0;opacity:0;display:flex;gap:8px;align-items:center;justify-content:center;transition:opacity .4s}
-    .client-item.active{opacity:1}
-    .client-icon{font-size:22px}
-    .client-name{font-weight:800;color:var(--primary)}
-
-    /* =========================
-       SERVICES / CONTACT cards
-       ========================= */
-    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:12px}
-    .card{background:var(--card-bg);padding:16px;border-radius:12px;box-shadow:0 10px 26px rgba(2,10,23,0.04);border:1px solid rgba(2,10,23,0.03)}
-    .card h3{margin:0 0 8px;color:var(--primary)}
-    .contact-grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
-    .contact-grid iframe{border-radius:10px;border:0;box-shadow:0 10px 24px rgba(0,0,0,0.06)}
-    .contact-list p{margin:8px 0;color:var(--muted)}
-
-    /* =========================
-       Responsive
-       ========================= */
-    @media(max-width:920px){
-      .modal-card{grid-template-columns:1fr}
-      #home{padding:18px;gap:14px;flex-direction:column;align-items:center;text-align:center}
-      .avatar-btn{width:120px;height:120px}
-      .home-center{max-width:520px}
-      .floating-reviews{left:10px;bottom:92px;width:200px}
-      .floating-clients{right:10px;bottom:92px;width:170px}
-      .contact-grid{grid-template-columns:1fr}
-    }
-    @media(max-width:680px){
-      .menu{display:none}
-      .hamburger{display:inline-flex}
-      .mobile-menu{display:none}
-      .home-float-badges{display:none}
-      .avatar-btn{width:110px;height:110px}
-      .floating-reviews, .floating-clients{
-        position:fixed;right:12px;left:auto;bottom:auto;top:86px;width:auto;padding:8px 12px;border-radius:999px;display:flex;align-items:center;gap:10px;
-      }
-      .floating-clients{top:150px}
-      .floating-reviews{top:86px}
-    }
-
-    /* Respect reduced-motion */
-    @media (prefers-reduced-motion: reduce){
-      .avatar-btn, .avatar-btn img, .modal-card, nav, .home-float-badges .hb, .floating-reviews .rev, .floating-clients .client-item {transition:none;animation:none}
-      .home-float-badges .hb, .floating-reviews, .floating-clients {animation:none}
-    }
-
   </style>
 </head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
-  <header>
-    <div class="nav-inner" role="banner">
-      <div class="brand" aria-hidden="false">
-        <div class="logo" aria-hidden="true">N</div>
-        <h1>Nottex Security Systems</h1>
-      </div>
+    <!-- Skip to content -->
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:px-gutter-md focus:py-2 focus:rounded focus:bg-light-primary focus:text-light-on-primary font-label text-label-lg">Skip to content</a>
 
-      <nav role="navigation" aria-label="Primary">
-        <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="mobileMenu" title="Open menu">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
+    <!-- Primary Header -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin py-gutter-md flex items-center justify-between gap-gutter-lg">
+        <a href="#home" class="flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary text-light-on-primary font-display text-title-lg">N</span>
+          <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Nottex Security Systems</span>
+        </a>
 
-        <ul class="menu" role="menubar" aria-hidden="false">
-          <li role="none"><a role="menuitem" href="#home" class="active">Home</a></li>
-          <li role="none"><a role="menuitem" href="#services">Services</a></li>
-          <li role="none"><a role="menuitem" href="#gallery">Gallery</a></li>
-          <li role="none"><a role="menuitem" href="#reviews">Reviews</a></li>
-          <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
-          <li role="none"><a role="menuitem" href="#clients">Clients</a></li>
-        </ul>
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-lg">
+          <a href="#home" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary font-medium">Home</a>
+          <a href="#services" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Services</a>
+          <a href="../nottex-gallery/NottexGallery.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Gallery</a>
+          <a href="../nottex-contact/NottexContact.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Contact</a>
+          <a href="#clients" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">Clients</a>
+        </nav>
 
-        <div id="mobileMenu" class="mobile-menu" role="menu" aria-hidden="true">
-          <ul style="list-style:none;margin:0;padding:8px 4px;display:flex;flex-direction:column;gap:8px">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#gallery">Gallery</a></li>
-            <li><a href="#reviews">Reviews</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="#clients">Clients</a></li>
-          </ul>
-        </div>
-      </nav>
-
-      <div style="display:flex;gap:10px;align-items:center">
-        <a class="cta-compact" href="https://wa.me/919502424546" rel="noopener noreferrer">💬 WhatsApp</a>
-      </div>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <!-- HOME -->
-    <section id="home" aria-labelledby="home-heading">
-  
-      </div>
-
-      <!-- Left Founder -->
-      <button class="avatar-btn" id="kalyan-btn" aria-label="Kalyan Desetti — Technical Engineer and Founder" data-name="Kalyan Desetti" data-role="Technical Engineer & Founder" data-img="Kalyan Desetti.webp" data-bio="Kalyan leads engineering and implementation efforts at Nottex with expertise in CCTV integration, planning and on-site deployments.">
-        <img src="Kalyan Desetti.webp" alt="Kalyan Desetti" loading="lazy" width="140" height="140">
-      </button>
-
-      <!-- Center -->
-      <div class="home-center">
-        <h1 id="home-heading">Nottex <span class="primary-text">Security Systems</span></h1>
-        <h2>CCTV | Security Alarms | Installation & AMC Support</h2>
-        <p>Reliable security solutions for homes, businesses & industries. Professional installation, 24/7 support and yearly AMC plans.</p>
-
-        <div class="btn-row" role="group" aria-label="Primary actions">
-          <a class="cta" href="upi://pay?pa=Nottex@upi&pn=Nottex%20Security&am=1" aria-label="Pay Online / UPI">💳 Pay Online / UPI</a>
-          <a class="secondary" href="https://wa.me/919502424546" rel="noopener noreferrer" aria-label="Chat on WhatsApp">💬 Chat on WhatsApp</a>
-        </div>
-
-        <div class="home-badges" aria-hidden="true">
-          <span class="badge">🛡 Trusted by homes</span>
-          <span class="badge">🎥 4K CCTV options</span>
-          <span class="badge">🕑 24/7 Support</span>
+        <div class="flex items-center gap-gutter-sm">
+          <!-- COMPONENT: button-with-icon -->
+          <a href="https://wa.me/919502424546" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span data-design-text-token="label-lg">WhatsApp</span>
+          </a>
         </div>
       </div>
+    </header>
 
-      <!-- Right Founder -->
-      <button class="avatar-btn" id="lenin-btn" aria-label="Lenin Desetti — Technical Engineer and Co-Founder" data-name="Lenin Desetti" data-role="Technical Engineer & Co-Founder" data-img="Lenin Desetti.webp" data-bio="Lenin focuses on systems and network design, ensuring secure, resilient and well-monitored installations for clients.">
-        <img src="Lenin Desetti.webp" alt="Lenin Desetti" loading="lazy" width="140" height="140">
-      </button>
-    </section>
+    <main id="main-content" class="flex-1">
 
-    <!-- SERVICES -->
-    <section id="services" class="section" aria-labelledby="services-heading">
-      <h2 id="services-heading">Our Services</h2>
-      <div class="cards" role="list">
-        <div class="card" role="listitem">
-          <h3>CCTV Installation & Maintenance</h3>
-          <p>Installation of high-resolution cameras, DVR/NVR setup, remote monitoring and yearly AMC plans.</p>
+      <!-- Hero Section -->
+      <section id="home" class="py-gutter-xl lg:py-section border-b border-light-outline-variant bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-start px-3 py-1 rounded-full bg-light-surface-container border border-light-outline-variant">
+              <span class="material-symbols-outlined text-light-secondary text-title-md" aria-hidden="true">verified_user</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface">CCTV | Security Alarms | Across India Installation &amp; AMC</span>
+            </div>
+
+            <h1 data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-light-on-surface text-balance">
+              Nottex Security Systems
+            </h1>
+
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              Reliable security solutions for homes, businesses &amp; industries across India. Professional installation, 24/7 support and yearly AMC plans.
+            </p>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <!-- COMPONENT: button-primary -->
+              <a href="#contact" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">call</span>
+                <span data-design-text-token="label-lg">Request Free Quote</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="https://wa.me/919502424546" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-surface-container-lowest text-light-primary border border-light-outline-variant font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+                <span data-design-text-token="label-lg">Chat on WhatsApp</span>
+              </a>
+            </div>
+
+            <!-- 3 Trust Highlights -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-md border-t border-light-outline-variant">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">public</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Across India Service</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">videocam</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">4K CCTV options</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-light-secondary text-title-lg" aria-hidden="true">schedule</span>
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">24/7 Support</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hero Image Card -->
+          <div class="lg:col-span-5">
+            <div class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA6hovmLHfakuw_QYhXfl-PV7o2OrkbPweLb392dgMIJJazNc8qIPQyjCYUVDOBhuYLM54UnuSSMmuNCyaBMJm2Z622ceRQglfIbK7o-kgHOlkv9_2aR8ot02t2MpX9MGtN9rDDzyxHgPsPGGfMjiYQ7Fo-xXHBzAA10T7_SUzPoyw0CrHQWLzOSFpQIEPPnM6jHoSpHp_eoLomVOtb1QiftqoJU1ODx7Qv1OpyuEY0kHeXiR3-1Uf3eg" alt="Nottex 4K CCTV camera installation on commercial building exterior" class="w-full h-72 object-cover">
+              <div class="p-gutter-lg flex items-center justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary">ALL-INDIA SERVICE • HYDERABAD HQ</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Pan-India Installation &amp; AMC</span>
+                </div>
+                <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">+91 95024 24546</span>
+              </div>
+            </div>
+          </div>
         </div>
-        <div class="card" role="listitem">
-          <h3>Security Alarm Systems</h3>
-          <p>Intrusion alarms, door sensors, panic buttons, and alarm maintenance.</p>
+      </section>
+
+      <!-- Our Services -->
+      <section id="services" class="py-gutter-xl lg:py-section bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs max-w-2xl">
+            <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary">WHAT WE DO</span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Our Services</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- Service 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-md">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">CCTV Installation &amp; Maintenance</h3>
+                <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">videocam</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Installation of high-resolution cameras, DVR/NVR setup, remote monitoring and yearly AMC plans.
+              </p>
+            </article>
+
+            <!-- Service 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-md">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Security Alarm Systems</h3>
+                <span class="material-symbols-outlined text-light-secondary text-headline-md" aria-hidden="true">notifications_active</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Intrusion alarms, door sensors, panic buttons, and alarm maintenance.
+              </p>
+            </article>
+
+            <!-- Service 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-md">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">Network &amp; Systems</h3>
+                <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">lan</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Network design, cabling, PoE switches, and secure remote access for surveillance systems.
+              </p>
+            </article>
+
+            <!-- Service 4 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-md">
+                <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface">On-Site Support &amp; AMC</h3>
+                <span class="material-symbols-outlined text-light-primary text-headline-md" aria-hidden="true">support_agent</span>
+              </header>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                Scheduled maintenance, priority support, and spare-part replacements under AMC.
+              </p>
+            </article>
+          </div>
         </div>
-        <div class="card" role="listitem">
-          <h3>Network & Systems</h3>
-          <p>Network design, cabling, PoE switches, and secure remote access for surveillance systems.</p>
+      </section>
+
+      <!-- Installation & Product Gallery -->
+      <section id="gallery" class="py-gutter-xl lg:py-section bg-light-surface border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-xl">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary">SITE WORK</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Installation &amp; Product Gallery</h2>
+            </div>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Clean conduit routing, PoE racks, and commercial-grade hardware</span>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg">
+            <figure class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA6hovmLHfakuw_QYhXfl-PV7o2OrkbPweLb392dgMIJJazNc8qIPQyjCYUVDOBhuYLM54UnuSSMmuNCyaBMJm2Z622ceRQglfIbK7o-kgHOlkv9_2aR8ot02t2MpX9MGtN9rDDzyxHgPsPGGfMjiYQ7Fo-xXHBzAA10T7_SUzPoyw0CrHQWLzOSFpQIEPPnM6jHoSpHp_eoLomVOtb1QiftqoJU1ODx7Qv1OpyuEY0kHeXiR3-1Uf3eg" alt="Outdoor 4K IP67 dome CCTV installation" class="w-full h-48 object-cover">
+              <figcaption class="p-gutter-md">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface block">4K Perimeter CCTV</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">IP67 Weatherproof Mount</span>
+              </figcaption>
+            </figure>
+
+            <figure class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDHNeuUtWiPuuwqTEou-w21RfdXLxR6dmcqaDPZnuk5no1OU92AEg4ADzzHzPV-oJDh040qNayUDxFOSBEW96SkeaRUPOkvEVTTbm-reXzggWYAj8_rnBU43dPMu3Kefk2Xw7YCZSYFHvKTtDwIG9TuxHxjmb9dLWUEa5JusyabQx4QrlHLyaLoKs4UMFxLjTCnJ9xR89LGaQMUTWRAHjB6T66ODumvzDOIXkfo4HxmjlnTzaDGec8-Oa3qAQul" alt="Wall-mounted PoE switch and NVR rack" class="w-full h-48 object-cover">
+              <figcaption class="p-gutter-md">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface block">PoE &amp; NVR Rack</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Structured CAT6 Cabling</span>
+              </figcaption>
+            </figure>
+
+            <figure class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDi5kx5Lr9QusrHd7JfKxrexEbMZEITisvXnLZ_qHJ9NA7OtP1XRvon8Y0XmCWuYFApXSKNwk05cKEH8FBId3RgSH_G0jdoaIulFe9R8m8o76Po2fczIIeZDf8EBxw0MowyQvEbubBj9PjobdeIRZuWuqJJRXzpWqwF6iChx6ntuLdMk2B8xIxEkmmtXTpRcwaqE2l7jGyhYGIn041_niyu_QdDCxvcA8SYbX2QJO4nrPCZnhNFyE6pXikKZYE" alt="Security and fire alarm manual call point and detector" class="w-full h-48 object-cover">
+              <figcaption class="p-gutter-md">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface block">Alarm &amp; Sensors</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Panel &amp; Panic Triggers</span>
+              </figcaption>
+            </figure>
+
+            <figure class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrALpm68IlSyPr_TQpG_CKp6wJnMBiFputrtED0gisAb41UfqVpkIsLxIdXtMR5S3-5c_ZjoqVOnxraVVZUndk8B3oy0ZNaTXJlBIGOpQe_OUaI9r5CYuFYwllHBKrcJdL2BSmg3U5zkx9PKpeQfGqcjsYuutY5ff5v3E1gWucbANl6PtnMBXENd_Mu6YBu-JIfaAu5tiCKSSZr0PSq0XmPAasXo1rZ5THkpFVO6Jiye8RzGVqZSYPxJlKTb0qaidcCWy8o" alt="Site electrical distribution and power backup wiring" class="w-full h-48 object-cover">
+              <figcaption class="p-gutter-md">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface block">Power &amp; Cabling</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Protected Site Wiring</span>
+              </figcaption>
+            </figure>
+
+            <figure class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrChWyILxo5YiV0mZrX9cOlw2qkhbzRfJhdSubZt7DwxwyQneCmFVh4mCBMVWNpXOSLut8wHdovris2MhjtgF77j0msxOdXSEwQXo-MD3zXX-CAWFVA8YVJt3oFk9cIZTZsdmUyOJFxwqDMH7vb2YrsE_TuwK5N469rJTRqLmvyitx2dwPm2HAQZ8-iZvUOnQymKv7fiqsAbG6NCBHVu2kBmmnnOajF3ge2inY0qNrj2C8XvdDaXv-reK-Qkt5gXbg" alt="4K infrared bullet CCTV camera mounted at warehouse gate" class="w-full h-48 object-cover">
+              <figcaption class="p-gutter-md">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface block">IR Bullet Camera</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Long-Range Night Vision</span>
+              </figcaption>
+            </figure>
+
+            <figure class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCQB4mlJuX6fIgT9rycivAN6SDa_ZxWannyy7nB_t4_hHlB4Mq7uHhw06NDqY_KE7Dr2SuP_fM5-TY06D9r8UYKk-lNe_hE-7uZBiaU17lQA04eamPZTlF4Hy83evBy3MTmLA0frKJreUCKiFwgWyc3leax7TdMknsl5uMTH5dSBLeEAVovVecn9j3v_pb9vsqLXand0kV1jpbALlyIiQsByxTxmBizFle9Aop9gti5b9sc1ho6NrHjrf8XAGB2" alt="Indoor 4K dome CCTV camera on retail ceiling" class="w-full h-48 object-cover">
+              <figcaption class="p-gutter-md">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface block">Indoor 4K Dome</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Wide-Angle Retail &amp; Office</span>
+              </figcaption>
+            </figure>
+
+            <figure class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAqIPic9v1e8SP4_4DfqAs2RbsczEr1D92SIMBj9gbhUzbOrvKB8KaavwajOI-6uJKV1gWibFuLhNSo8e7PRVQaSFR6N_loC_nbBeeLRAJ3-TDY49vwCWEYhM8POuLUn_BgDRHEAOsr-NoqqL7K3GOY6kXgqJ5RpwVABwq542EzQs588Z989AMv0TOKlZ5bizb95uxmt4vT2RVk7e27DZWrN5VYeH3Wiuk3A490fCg9X9W2xQ4icSpeSX8kWgts" alt="Multi-camera NVR monitoring workstation display" class="w-full h-48 object-cover">
+              <figcaption class="p-gutter-md">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface block">NVR Control Desk</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Live Multi-Feed Playback</span>
+              </figcaption>
+            </figure>
+
+            <figure class="rounded-lg overflow-hidden border border-light-outline-variant bg-light-surface-container-lowest shadow-sm flex flex-col">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrASESj8WxKBe9CO2uqa2aBfC-nZ5xRSJoANDMhujQcZ2nQiQsEyWuVNsWZGpF6eHGsd-pn4u4j0J82m6WkIEv_3q9DKNgjgWbg8HzAhkxtPi3vbjnVtvleqfjQ_AgB8hfJH1X8fvucbWjJw9SImGUstD65jQObQut-9P_5iLRS1iJemEc6ball6cvLRsArGnwDjU-oF476vUCqFkIWMTxpUTW2skJsFyl6icIsK-mDZY3SB6dN9mpWpIZVpPETF" alt="Intrusion alarm keypad and magnetic door sensor" class="w-full h-48 object-cover">
+              <figcaption class="p-gutter-md">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface block">Door Sensor &amp; Keypad</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Intrusion &amp; Access Control</span>
+              </figcaption>
+            </figure>
+          </div>
         </div>
-        <div class="card" role="listitem">
-          <h3>On-Site Support & AMC</h3>
-          <p>Scheduled maintenance, priority support, and spare-part replacements under AMC.</p>
+      </section>
+
+      <!-- Our Valued Clients & Across India Coverage -->
+      <section id="clients" class="py-gutter-xl lg:py-section bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-col gap-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary">PAN-INDIA CLIENTS</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Our Valued Clients</h2>
+            </div>
+            <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Serving retail, quick-commerce, corporate &amp; residential sites across India</span>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-gutter-md">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">shopping_cart</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">D-Mart</span>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-secondary text-title-lg" aria-hidden="true">local_shipping</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Instamart</span>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">shopping_basket</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">BigBasket</span>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-secondary text-title-lg" aria-hidden="true">inventory_2</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Amazon</span>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">local_mall</span>
+              <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Flipkart</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-on-surface-variant text-title-lg" aria-hidden="true">corporate_fare</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">Corporate</span>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-on-surface-variant text-title-lg" aria-hidden="true">storefront</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">Retail</span>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-on-surface-variant text-title-lg" aria-hidden="true">domain</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">Malls</span>
+            </div>
+            <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-light-on-surface-variant text-title-lg" aria-hidden="true">apartment</span>
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">Apartments</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Us -->
+      <section id="contact" class="py-gutter-xl lg:py-section bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+          <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-secondary">GET IN TOUCH</span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile lg:text-headline-lg text-light-on-surface">Contact Us</h2>
+            </div>
+
+            <div class="flex flex-col gap-gutter-md">
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary text-title-lg mt-0.5" aria-hidden="true">call</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Phone</span>
+                  <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-on-surface tabular-nums">+91 95024 24546, +91 96661 87717</span>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary text-title-lg mt-0.5" aria-hidden="true">mail</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Email</span>
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface">info@nottex.in</span>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-light-primary text-title-lg mt-0.5" aria-hidden="true">location_on</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Location</span>
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface">OU Colony, RL Nagar, Rampally, Hyderabad, Telangana</span>
+                </div>
+              </div>
+
+              <div class="flex items-start gap-gutter-md">
+                <span class="material-symbols-outlined text-light-secondary text-title-lg mt-0.5" aria-hidden="true">schedule</span>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Office hours</span>
+                  <span data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface">Mon–Sat, 9:00 AM – 6:00 PM</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Quick Callback / Survey Request Card -->
+          <div class="lg:col-span-6 bg-light-surface-container-low border border-light-outline-variant rounded-lg p-gutter-lg lg:p-gutter-xl flex flex-col gap-gutter-md">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Request a Callback or AMC Quote</h3>
+            <form id="contact-form" class="flex flex-col gap-gutter-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Full name</span>
+                <input type="text" required placeholder="Enter your name" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant px-gutter-md py-2.5 text-body-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </label>
+
+              <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">Phone / WhatsApp number</span>
+                <div class="relative flex items-center">
+                  <span class="material-symbols-outlined absolute left-3 text-light-outline text-title-md pointer-events-none" aria-hidden="true">call</span>
+                  <input type="tel" required placeholder="+91 95024 24546" inputmode="tel" class="w-full rounded bg-light-surface-container-lowest border border-light-outline-variant pl-10 pr-gutter-md py-2.5 font-mono text-mono-md text-light-on-surface placeholder:text-light-outline focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                </div>
+              </label>
+
+              <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Request Free Quote</span>
+              </button>
+
+              <div id="contact-confirmation" class="hidden p-gutter-md rounded bg-light-surface-container-lowest border border-light-primary flex items-center gap-gutter-sm" role="status">
+                <span class="material-symbols-outlined text-light-primary text-title-lg" aria-hidden="true">check_circle</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Thank you! Our Hyderabad team will reach out shortly.</span>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-light-inverse-surface text-light-inverse-on-surface py-gutter-lg border-t border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-gutter-lg lg:px-page-margin flex flex-wrap items-center justify-between gap-gutter-md">
+        <span data-design-text-token="body-md" class="font-body text-body-md text-light-outline-variant">© 2026 Nottex Security Systems | All Rights Reserved</span>
+        <div class="flex items-center gap-gutter-md">
+          <a href="#home" aria-label="Website" class="text-light-outline-variant hover:text-light-inverse-on-surface"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">language</span></a>
+          <a href="#contact" aria-label="Email" class="text-light-outline-variant hover:text-light-inverse-on-surface"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">mail</span></a>
+          <a href="https://wa.me/919502424546" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="text-light-outline-variant hover:text-light-inverse-on-surface"><span class="material-symbols-outlined text-title-lg" aria-hidden="true">chat</span></a>
         </div>
       </div>
-    </section>
+    </footer>
 
-    <!-- GALLERY -->
-    <section id="gallery" class="section" aria-labelledby="gallery-heading">
-      <h2 id="gallery-heading">Installation & Product Gallery</h2>
-      <div class="gallery" role="list">
-        <img src="image1.webp" alt="CCTV Installation Example" tabindex="0" loading="lazy" onclick="openImageModal(this.src,this.alt)">
-        <img src="image2.webp" alt="Security Alarm System" tabindex="0" loading="lazy" onclick="openImageModal(this.src,this.alt)">
-        <img src="image3.webp" alt="Professional Installation Site" tabindex="0" loading="lazy" onclick="openImageModal(this.src,this.alt)">
-        <img src="image4.webp" alt="AMC Service Checkup" tabindex="0" loading="lazy" onclick="openImageModal(this.src,this.alt)">
-        <img src="image1.webp" alt="CCTV Installation Example" tabindex="0" loading="lazy" onclick="openImageModal(this.src,this.alt)">
-        <img src="image2.webp" alt="Security Alarm System" tabindex="0" loading="lazy" onclick="openImageModal(this.src,this.alt)">
-      </div>
-    </section>
-
-    <!-- REVIEWS in page -->
-    <section id="reviews" class="section" aria-labelledby="reviews-heading">
-      <h2 id="reviews-heading">Customer Reviews ⭐⭐⭐⭐⭐</h2>
-      <div class="review-track" aria-hidden="true">
-        <div class="card"><strong>Praveen</strong><div>"Excellent installation & fast support!"</div></div>
-        <div class="card"><strong>Ramesh</strong><div>"Quality cameras & good AMC support."</div></div>
-        <div class="card"><strong>Anusha</strong><div>"Professional and reasonable pricing."</div></div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section" aria-labelledby="contact-heading">
-      <h2 id="contact-heading">Contact Us</h2>
-      <div class="contact-grid">
-        <div class="contact-list">
-          <p><strong>Phone:</strong> <a href="tel:+919502424546">+91 95024 24546</a>, <a href="tel:+919666187717">+91 96661 87717</a></p>
-          <p><strong>Email:</strong> <a href="mailto:info@nottex.in">info@nottex.in</a></p>
-          <p><strong>Location:</strong> OU Colony, RL Nagar, Rampally, <strong>Hyderabad, Telangana</strong></p>
-          <p>Office hours: Mon–Sat, 9:00 AM – 6:00 PM</p>
-        </div>
-        <div>
-          <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18..." loading="lazy" title="Company Location on Google Maps" style="width:100%;height:220px;"></iframe>
-        </div>
-      </div>
-    </section>
-
-    <!-- CLIENTS (in page) -->
-    <section id="clients" class="section" aria-labelledby="clients-heading">
-      <h2 id="clients-heading">Our Valued Clients</h2>
-      <div class="clients-grid" style="display:flex;gap:18px;justify-content:center;align-items:center;flex-wrap:wrap">
-        <div class="client-logo" aria-hidden="true"><span style="font-size:36px">🛒</span><div style="font-weight:800">D-Mart</div></div>
-        <div class="client-logo" aria-hidden="true"><span style="font-size:36px">🏢</span><div style="font-weight:800">Company B</div></div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Modal: used for both founder profiles and gallery images -->
-  <div id="modal" class="modal" role="dialog" aria-hidden="true" aria-modal="true" aria-label="Profile or Image dialog">
-    <button class="modal-close" id="modal-close" aria-label="Close dialog">✕</button>
-    <div class="modal-card" role="document" aria-live="polite">
-      <div class="modal-media" id="modal-media">
-        <img id="modal-img" src="" alt="">
-      </div>
-      <div class="modal-body">
-        <div>
-          <div class="modal-title" id="modal-title">Name</div>
-          <div class="modal-role" id="modal-role">Role</div>
-          <div class="modal-bio" id="modal-bio">Short bio or caption goes here.</div>
-        </div>
-        <div class="modal-actions" id="modal-actions">
-          <a id="action-call" class="action-btn action-call" href="#" role="button" rel="noopener noreferrer">📞 Call</a>
-          <a id="action-wa" class="action-btn action-wa" href="#" role="button" rel="noopener noreferrer">💬 WhatsApp</a>
-          <a id="action-mail" class="action-btn action-mail" href="#" role="button" rel="noopener noreferrer">✉️ Email</a>
-        </div>
-      </div>
-    </div>
   </div>
 
-  <!-- Footer -->
-  <footer role="contentinfo">
-    <p style="margin:0">© <span id="current-year">2025</span> Nottex Security Systems | All Rights Reserved</p>
-    <div style="margin-top:8px">
-      <a href="#" rel="noopener noreferrer" style="margin-right:8px">🌐</a>
-      <a href="#" rel="noopener noreferrer" style="margin-right:8px">📘</a>
-      <a href="#" rel="noopener noreferrer">📸</a>
-    </div>
-  </footer>
-
-<script>
-/* =========================
-   Utilities & state
-   ========================= */
-(function(){
-  // Elements
-  const navbar = document.querySelector('.nav-inner');
-  const hamburger = document.getElementById('hamburger');
-  const mobileMenu = document.getElementById('mobileMenu');
-  const kalyanBtn = document.getElementById('kalyan-btn');
-  const leninBtn  = document.getElementById('lenin-btn');
-  const modal = document.getElementById('modal');
-  const modalImg = document.getElementById('modal-img');
-  const modalTitle = document.getElementById('modal-title');
-  const modalRole = document.getElementById('modal-role');
-  const modalBio = document.getElementById('modal-bio');
-  const actionCall = document.getElementById('action-call');
-  const actionWa = document.getElementById('action-wa');
-  const actionMail = document.getElementById('action-mail');
-  const modalClose = document.getElementById('modal-close');
-
-  // Sticky nav shadow on scroll
-  function onScroll() {
-    navbar.classList.toggle('scrolled', window.scrollY > 48);
-  }
-  window.addEventListener('scroll', onScroll, {passive:true});
-  onScroll();
-
-  // Mobile menu toggle
-  hamburger.addEventListener('click', ()=>{
-    const open = hamburger.getAttribute('aria-expanded') === 'true';
-    hamburger.setAttribute('aria-expanded', String(!open));
-    if(open){
-      mobileMenu.setAttribute('aria-hidden','true');
-      mobileMenu.style.display = 'none';
-    } else {
-      mobileMenu.setAttribute('aria-hidden','false');
-      mobileMenu.style.display = 'block';
-    }
-  });
-
-  // Open modal helper
-  function openProfileModal({img, name, role, bio, phone, wa, mail}) {
-    // show modal
-    modalImg.src = img || '';
-    modalImg.alt = name || '';
-    modalTitle.textContent = name || '';
-    modalRole.textContent = role || '';
-    modalBio.textContent = bio || '';
-    // actions
-    const tel = phone || '+919502424546';
-    const waLink = wa || `https://wa.me/919502424546?text=Hi%20${encodeURIComponent(name||'')}`;
-    const mailto = mail || 'mailto:info@nottex.in';
-    if(actionCall && actionWa && actionMail){
-      actionCall.href = `tel:${tel}`;
-      actionCall.setAttribute('aria-label', 'Call ' + (name||''));
-      actionWa.href = waLink;
-      actionMail.href = mailto;
-      actionCall.style.display = actionWa.style.display = actionMail.style.display = '';
-    }
-    modal.setAttribute('aria-hidden','false');
-    // trap focus simply
-    if(modalClose) modalClose.focus();
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeModal(){
-    modal.setAttribute('aria-hidden','true');
-    modalImg.src = '';
-    modalTitle.textContent = '';
-    modalRole.textContent = '';
-    modalBio.textContent = '';
-    document.body.style.overflow = '';
-  }
-
-  // Wire founder buttons to open profile modal (with data attributes)
-  [kalyanBtn, leninBtn].forEach(btn=>{
-    if(!btn) return;
-    btn.addEventListener('click',()=> {
-      openProfileModal({
-        img: btn.dataset.img,
-        name: btn.dataset.name,
-        role: btn.dataset.role,
-        bio: btn.dataset.bio
-      });
-    });
-    btn.addEventListener('keydown',(e)=>{
-      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); btn.click(); }
-    });
-  });
-
-  // Gallery images open modal as image-only
-  document.querySelectorAll('.gallery img').forEach(img=>{
-    img.addEventListener('click', ()=> {
-      openProfileModal({
-        img: img.src,
-        name: img.alt || 'Image',
-        role: '',
-        bio: ''
-      });
-      // hide actions for pure images
-      if(actionCall && actionWa && actionMail){
-        actionCall.style.display = actionWa.style.display = actionMail.style.display = 'none';
+  <script>
+    (function () {
+      var form = document.getElementById('contact-form');
+      var conf = document.getElementById('contact-confirmation');
+      if (form && conf) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          conf.classList.remove('hidden');
+          form.reset();
+        });
       }
-    });
-    img.addEventListener('keydown',(e)=>{ if(e.key==='Enter' || e.key===' ') { e.preventDefault(); img.click(); } });
-  });
+    })();
+  </script>
 
-  // modal close handlers
-  if(modalClose){
-    modalClose.addEventListener('click', closeModal);
-    modal.addEventListener('click', (e)=>{
-      if(e.target === modal) closeModal();
-    });
-    document.addEventListener('keydown', (e)=>{
-      if(e.key === 'Escape' && modal.getAttribute('aria-hidden') === 'false') closeModal();
-    });
-  }
 
-  // Intersection observer to toggle active nav link
-  const sections = document.querySelectorAll('main section[id]');
-  const navLinks = document.querySelectorAll('nav .menu a');
-  const io = new IntersectionObserver(entries=>{
-    entries.forEach(en=>{
-      if(en.isIntersecting){
-        navLinks.forEach(a=>a.classList.remove('active'));
-        const id = en.target.id;
-        const target = document.querySelector(`nav .menu a[href="#${id}"]`);
-        if(target) target.classList.add('active');
-      }
-    });
-  }, {root:null, rootMargin:'0px 0px -50% 0px', threshold:0});
-  sections.forEach(s=>io.observe(s));
-
-  // Update footer year
-  const yel = document.getElementById('current-year');
-  if(yel) yel.textContent = new Date().getFullYear();
-
-  // Entrance animations (respect reduced motion)
-  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    const k = kalyanBtn, l = leninBtn, c = document.querySelector('.home-center');
-    if(k){ k.style.transform = 'translateX(-20px)'; k.style.opacity = '0'; setTimeout(()=>{ k.style.transition='transform .8s cubic-bezier(.2,.9,.3,1),opacity .8s'; k.style.transform='translateX(0)'; k.style.opacity='1'; }, 180); }
-    if(l){ l.style.transform = 'translateX(20px)'; l.style.opacity = '0'; setTimeout(()=>{ l.style.transition='transform .8s cubic-bezier(.2,.9,.3,1),opacity .8s'; l.style.transform='translateX(0)'; l.style.opacity='1'; }, 320); }
-    if(c){ c.style.transform = 'translateY(12px)'; c.style.opacity = '0'; setTimeout(()=>{ c.style.transition='transform .8s cubic-bezier(.2,.9,.3,1),opacity .8s'; c.style.transform='translateY(0)'; c.style.opacity='1'; }, 260); }
-  }
-
-  // -------------------------
-  // Review rotator (auto-rotate)
-  // -------------------------
-  const reviewRotator = document.getElementById('review-rotator');
-  const reviewDots = document.getElementById('review-dots');
-  if(reviewRotator && reviewDots){
-    const revs = Array.from(reviewRotator.querySelectorAll('.rev'));
-    const dots = Array.from(reviewDots.querySelectorAll('button'));
-    let rIdx = 0;
-    function showReview(i){
-      revs.forEach((el, idx)=> el.classList.toggle('active', idx===i));
-      dots.forEach((d, idx)=> d.classList.toggle('active', idx===i));
-      rIdx = i;
-    }
-    // dot controls
-    dots.forEach((d, idx)=> d.addEventListener('click', ()=> showReview(idx)));
-    // auto rotate every 4s
-    let revTimer = setInterval(()=> {
-      showReview((rIdx+1) % revs.length);
-    }, 4000);
-    // pause on hover (desktop)
-    reviewRotator.addEventListener('mouseenter', ()=> clearInterval(revTimer));
-    reviewRotator.addEventListener('mouseleave', ()=> { revTimer = setInterval(()=> showReview((rIdx+1) % revs.length), 4000); });
-  }
-
-  // -------------------------
-  // Clients slideshow (icon + text) — vertical rotate every 3.2s
-  // -------------------------
-  const clientsTrack = document.getElementById('clients-track');
-  if(clientsTrack){
-    const items = Array.from(clientsTrack.querySelectorAll('.client-item'));
-    let cIdx = 0;
-    function showClient(i){
-      items.forEach((el, idx)=> el.classList.toggle('active', idx===i));
-      cIdx = i;
-    }
-    let clientTimer = setInterval(()=> {
-      showClient((cIdx+1) % items.length);
-    }, 3200);
-    clientsTrack.addEventListener('mouseenter', ()=> clearInterval(clientTimer));
-    clientsTrack.addEventListener('mouseleave', ()=> { clientTimer = setInterval(()=> showClient((cIdx+1) % items.length), 3200); });
-  }
-
-  // Expose for debugging if needed
-  window.openProfileModal = openProfileModal;
-
-})();
-</script>
-</body>
-</html>
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Nottex Security Systems — CCTV & Security Solutions</title>
-  <meta name="description" content="Nottex Security Systems — CCTV installation, alarms, AMC and 24/7 support.">
-
-  <!-- Google Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
-
-  <style>
-    /* =========================
-       Variables & base resets
-       ========================= */
-    :root{
-      --primary:#003366;
-      --accent:#ff7b00;
-      --success:#008000;
-      --nav-height:68px;
-      --max-width:1200px;
-      --glass: rgba(255,255,255,0.06);
-      --soft-blue-1: #e8f1ff;
-      --soft-blue-2: #ffffff;
-      --muted:#6b7280;
-      --card-bg: rgba(255,255,255,0.95);
-    }
-    *{box-sizing:border-box}
-    html,body{height:100%;margin:0;background:linear-gradient(120deg,var(--soft-blue-1),var(--soft-blue-2));font-family:Inter,Arial,Helvetica,sans-serif;line-height:1.45;color:#0f1724;-webkit-font-smoothing:antialiased}
-    a{color:inherit}
-    img{display:block;max-width:100%;height:auto}
-    button{font-family:inherit}
-    .visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-
-    /* =========================
-       NAV
-       ========================= */
-    header{position:fixed;left:0;right:0;top:0;z-index:1200}
-    .nav-inner{
-      height:var(--nav-height);
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:12px;
-      padding:0 18px;
-      background:rgba(255,255,255,0.86);
-      backdrop-filter: blur(6px);
-      border-bottom:1px solid rgba(0,0,0,0.06);
-    }
-    .brand{display:flex;align-items:center;gap:12px}
-    .brand .logo{
-      width:44px;height:44px;border-radius:8px;background:linear-gradient(135deg,var(--primary),#072033);display:grid;place-items:center;color:#fff;font-weight:800;font-size:18px;box-shadow:0 6px 18px rgba(2,10,23,0.08)
-    }
-    .brand h1{font-size:16px;margin:0;color:var(--primary);font-weight:800}
-    nav{display:flex;align-items:center;gap:8px}
-    .menu{display:flex;gap:18px;list-style:none;margin:0;padding:0}
-    .menu a{display:inline-block;padding:8px 6px;text-decoration:none;border-radius:8px;font-weight:600;color:var(--muted)}
-    .menu a:hover,.menu a.active{color:var(--primary);background:rgba(0,51,102,0.04)}
-    .cta-compact{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;padding:8px 12px;border-radius:10px;font-weight:800;text-decoration:none;box-shadow:0 8px 26px rgba(255,123,0,0.12)}
-    /* hamburger */
-    .hamburger{display:none;border:0;background:transparent;padding:8px;border-radius:8px}
-    .hamburger svg{width:22px;height:22px;color:var(--primary)}
-    .mobile-menu{display:none;position:absolute;left:12px;right:12px;top:calc(var(--nav-height) + 12px);background:var(--card-bg);padding:12px;border-radius:10px;box-shadow:0 14px 40px rgba(2,10,23,0.08)}
-
-    /* skip link */
-    .skip-link{position:absolute;left:8px;top:8px;background:#000;color:#fff;padding:6px 10px;border-radius:6px;z-index:1300;transform:translateY(-120%);transition:transform .18s}
-    .skip-link:focus{transform:translateY(0)}
-
-    main{padding-top:calc(var(--nav-height) + 18px)}
-    .section{max-width:var(--max-width);margin:28px auto;padding:0 18px}
-
-    /* =========================
-       HOME
-       ========================= */
-    #home{
-      max-width:var(--max-width);
-      margin:18px auto;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:20px;
-      padding:28px;
-      border-radius:12px;
-      background:linear-gradient(180deg, rgba(255,255,255,0.98) 0%, rgba(244,249,255,0.95) 100%);
-      color:#072033;
-      box-shadow:0 12px 40px rgba(2,10,23,0.06);
-      border:1px solid rgba(2,10,23,0.04);
-      position:relative;
-      overflow:visible;
-    }
-
-    /* Floating badges inside home */
-    .home-float-badges{
-      position:absolute;
-      left:18px;
-      top:18px;
-      display:flex;
-      gap:10px;
-      z-index:10;
-    }
-    .home-float-badges .hb{
-      background:rgba(0,51,102,0.05);
-      padding:6px 10px;border-radius:999px;font-weight:800;color:var(--primary);font-size:13px;backdrop-filter:blur(4px);
-      box-shadow:0 8px 16px rgba(3,37,66,0.04);
-      transform-origin:center;
-      animation:badgeFloat 3.6s ease-in-out infinite;
-    }
-    .home-float-badges .hb:nth-child(2){animation-delay:.25s}
-    .home-float-badges .hb:nth-child(3){animation-delay:.5s}
-
-    @keyframes badgeFloat {
-      0%{ transform:translateY(0) }
-      50%{ transform:translateY(-8px) }
-      100%{ transform:translateY(0) }
-    }
-
-    /* Avatar / profile cards */
-    .avatar-btn{
-      width:140px;height:140px;border-radius:50%;overflow:hidden;border:4px solid rgba(2,10,23,0.06);
-      background:linear-gradient(135deg, rgba(255,255,255,0.9), rgba(245,249,255,0.95));
-      display:inline-grid;place-items:center;cursor:pointer;
-      box-shadow:0 6px 20px rgba(2,10,23,0.06);
-      transition:transform .45s cubic-bezier(.2,.9,.3,1), box-shadow .35s;
-      flex-shrink:0;
-    }
-    .avatar-btn img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease}
-    .avatar-btn:hover{transform:translateY(-8px) scale(1.02);box-shadow:0 20px 40px rgba(2,10,23,0.08)}
-    .avatar-btn:hover img{transform:scale(1.03)}
-    .avatar-btn:focus{outline:3px solid rgba(0,51,102,0.12);outline-offset:6px}
-
-    /* Center content */
-    .home-center{flex:1 1 560px;max-width:640px;text-align:center;padding:6px 18px}
-    .home-center h1{font-size:32px;margin:8px 0 6px;letter-spacing:0.2px}
-    .home-center .primary-text{color:var(--primary);font-weight:900}
-    .home-center h2{font-size:16px;color:var(--primary);margin:8px 0 14px;font-weight:600}
-    .home-center p{color:#234; margin:0 0 18px}
-    .btn-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
-    .cta{background:var(--accent);color:#fff;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:800;box-shadow:0 8px 20px rgba(255,123,0,0.12);transition:transform .18s}
-    .cta:hover{transform:translateY(-3px)}
-    .secondary{background:transparent;color:var(--primary);padding:10px 14px;border-radius:10px;border:1px solid rgba(0,51,102,0.08)}
-
-    .home-badges{display:flex;gap:12px;justify-content:center;margin-top:16px;flex-wrap:wrap}
-    .badge{background:rgba(0,51,102,0.06);padding:6px 10px;border-radius:999px;font-weight:700;color:var(--primary);font-size:13px}
-
-    /* =========================
-       MODAL (founder / gallery)
-       ========================= */
-    .modal {
-      position:fixed;inset:0;display:none;align-items:center;justify-content:center;
-      background:rgba(2,8,16,0.5);z-index:1500;padding:20px;
-    }
-    .modal[aria-hidden="false"]{display:flex}
-    .modal-card{
-      width:100%;max-width:920px;border-radius:12px;background:#fff;overflow:hidden;
-      display:grid;grid-template-columns:360px 1fr;gap:0;box-shadow:0 20px 60px rgba(2,10,23,0.12)
-    }
-    .modal-media{background:#0b1b2a;display:flex;align-items:center;justify-content:center;padding:18px}
-    .modal-media img{width:100%;height:auto;max-height:640px;object-fit:cover;border-radius:6px}
-    .modal-body{padding:20px;display:flex;flex-direction:column;gap:10px}
-    .modal-title{font-size:20px;font-weight:800;color:#072033}
-    .modal-role{font-size:14px;color:#444}
-    .modal-bio{color:#333;font-size:15px;line-height:1.45;margin-top:8px}
-    .modal-actions{margin-top:auto;display:flex;gap:10px}
-    .action-btn{display:inline-flex;align-items:center;gap:8px;padding:10px 12px;border-radius:8px;text-decoration:none;font-weight:700}
-    .action-call{background:linear-gradient(90deg,#ff4d4d,#ff7b00);color:#fff}
-    .action-wa{background:#25D366;color:#fff}
-    .action-mail{background:#0b74da;color:#fff}
-    .modal-close{position:absolute;right:18px;top:18px;background:transparent;border:none;font-size:22px;color:#fff;cursor:pointer}
-
-    /* =========================
-       Gallery / rest of page basics
-       ========================= */
-    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
-    .gallery img{height:160px;object-fit:cover;border-radius:10px;cursor:pointer;box-shadow:0 10px 24px rgba(0,0,0,.06)}
-    footer{background:linear-gradient(90deg, rgba(0,51,102,0.95), rgba(0,34,68,0.95));color:#fff;padding:28px;text-align:center;border-top:1px solid rgba(255,255,255,0.02)}
-
-    /* Floating WhatsApp CTA with pulse */
-    .whatsapp-fab{position:fixed;right:18px;bottom:18px;background:#25D366;color:#fff;padding:12px 14px;border-radius:999px;font-weight:800;box-shadow:0 12px 30px rgba(37,211,102,.18);z-index:1400}
-    .whatsapp-fab::after{content:'';position:absolute;inset:auto;right:-6px;bottom:-6px;width:48px;height:48px;border-radius:50%;background:rgba(37,211,102,0.12);animation:pulse 2.6s infinite}
-    @keyframes pulse{0%{transform:scale(.9);opacity:1}70%{transform:scale(1.6);opacity:0}100%{opacity:0}}
-
-    /* =========================
-       FLOATING REVIEWS (auto-rotating)
-       ========================= */
-    .floating-reviews{
-      position:fixed;
-      left:12px;
-      bottom:120px;
-      width:220px;
-      background:linear-gradient(180deg, rgba(255,255,255,0.98), rgba(245,249,255,0.9));
-      backdrop-filter:blur(6px);
-      padding:12px;
-      border-radius:12px;
-      box-shadow:0 18px 40px rgba(2,10,23,0.08);
-      font-size:14px;
-      z-index:1400;
-      overflow:hidden;
-    }
-    .floating-reviews h4{margin:0 0 6px;font-size:15px;color:var(--primary)}
-    .review-rotator{height:56px;position:relative}
-    .review-rotator .rev{
-      position:absolute;left:0;right:0;top:0;opacity:0;padding-right:6px;transition:opacity .35s ease;
-      color:#123;line-height:1.25;font-weight:600;font-size:14px;
-    }
-    .review-rotator .rev.active{opacity:1}
-
-    /* small dots indicator */
-    .review-dots{display:flex;gap:6px;margin-top:8px;justify-content:center}
-    .review-dots button{width:8px;height:8px;border-radius:50%;background:rgba(2,10,23,0.12);border:none}
-    .review-dots button.active{background:var(--primary)}
-
-    /* =========================
-       FLOATING CLIENTS (icon + text slideshow)
-       ========================= */
-    .floating-clients{
-      position:fixed;
-      right:12px;
-      bottom:120px;
-      width:180px;
-      background:linear-gradient(180deg, rgba(255,255,255,0.98), rgba(245,249,255,0.92));
-      backdrop-filter:blur(6px);
-      padding:12px;
-      border-radius:12px;
-      box-shadow:0 18px 40px rgba(2,10,23,0.08);
-      font-size:14px;
-      z-index:1400;
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      overflow:hidden;
-    }
-    .clients-track{display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center;height:64px;position:relative}
-    .client-item{position:absolute;left:0;right:0;top:0;opacity:0;display:flex;gap:8px;align-items:center;justify-content:center;transition:opacity .4s}
-    .client-item.active{opacity:1}
-    .client-icon{font-size:22px}
-    .client-name{font-weight:800;color:var(--primary)}
-
-    /* =========================
-       SERVICES / CONTACT cards
-       ========================= */
-    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:12px}
-    .card{background:var(--card-bg);padding:16px;border-radius:12px;box-shadow:0 10px 26px rgba(2,10,23,0.04);border:1px solid rgba(2,10,23,0.03)}
-    .card h3{margin:0 0 8px;color:var(--primary)}
-    .contact-grid{display:grid;grid-template-columns:1fr 320px;gap:18px}
-    .contact-grid iframe{border-radius:10px;border:0;box-shadow:0 10px 24px rgba(0,0,0,0.06)}
-    .contact-list p{margin:8px 0;color:var(--muted)}
-
-    /* =========================
-       Responsive
-       ========================= */
-    @media(max-width:920px){
-      .modal-card{grid-template-columns:1fr}
-      #home{padding:18px;gap:14px;flex-direction:column;align-items:center;text-align:center}
-      .avatar-btn{width:120px;height:120px}
-      .home-center{max-width:520px}
-      .floating-reviews{left:10px;bottom:92px;width:200px}
-      .floating-clients{right:10px;bottom:92px;width:170px}
-      .contact-grid{grid-template-columns:1fr}
-    }
-    @media(max-width:680px){
-      .menu{display:none}
-      .hamburger{display:inline-flex}
-      .mobile-menu{display:none}
-      .home-float-badges{display:none}
-      .avatar-btn{width:110px;height:110px}
-      .floating-reviews, .floating-clients{
-        position:fixed;right:12px;left:auto;bottom:auto;top:86px;width:auto;padding:8px 12px;border-radius:999px;display:flex;align-items:center;gap:10px;
-      }
-      .floating-clients{top:150px}
-      .floating-reviews{top:86px}
-    }
-
-    /* Respect reduced-motion */
-    @media (prefers-reduced-motion: reduce){
-      .avatar-btn, .avatar-btn img, .modal-card, nav, .home-float-badges .hb, .floating-reviews .rev, .floating-clients .client-item {transition:none;animation:none}
-      .home-float-badges .hb, .floating-reviews, .floating-clients {animation:none}
-    }
-
-  </style>
-</head>
-<body>
-  <a class="skip-link" href="#main-content">Skip to content</a>
-
-  <header>
-    <div class="nav-inner" role="banner">
-      <div class="brand" aria-hidden="false">
-        <div class="logo" aria-hidden="true">N</div>
-        <h1>Nottex Security Systems</h1>
-      </div>
-
-      <nav role="navigation" aria-label="Primary">
-        <button class="hamburger" id="hamburger" aria-expanded="false" aria-controls="mobileMenu" title="Open menu">
-          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </button>
-
-        <ul class="menu" role="menubar" aria-hidden="false">
-          <li role="none"><a role="menuitem" href="#home" class="active">Home</a></li>
-          <li role="none"><a role="menuitem" href="#services">Services</a></li>
-          <li role="none"><a role="menuitem" href="#gallery">Gallery</a></li>
-          <li role="none"><a role="menuitem" href="#reviews">Reviews</a></li>
-          <li role="none"><a role="menuitem" href="#contact">Contact</a></li>
-          <li role="none"><a role="menuitem" href="#clients">Clients</a></li>
-        </ul>
-
-        <div id="mobileMenu" class="mobile-menu" role="menu" aria-hidden="true">
-          <ul style="list-style:none;margin:0;padding:8px 4px;display:flex;flex-direction:column;gap:8px">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#services">Services</a></li>
-            <li><a href="#gallery">Gallery</a></li>
-            <li><a href="#reviews">Reviews</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="#clients">Clients</a></li>
-          </ul>
-        </div>
-      </nav>
-
-      <div style="display:flex;gap:10px;align-items:center">
-        <a class="cta-compact" href="https://wa.me/919502424546" rel="noopener noreferrer">💬 WhatsApp</a>
-      </div>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <!-- HOME -->
-    <section id="home" aria-labelledby="home-heading">
-      <div class="home-float-badges" aria-hidden="true">
-        <div class="hb">🛡 Trusted</div>
-        <div class="hb">🎥 4K Options</div>
-        <div class="hb">🕑 24/7</div>
-      </div>
-
-      <!-- Left Founder -->
-      <button class="avatar-btn" id="kalyan-btn" aria-label="Kalyan Desetti — Technical Engineer and Founder" data-name="Kalyan Desetti" data-role="Technical Engineer & Founder" data-img="Kalyan Desetti.webp" data-bio="Kalyan leads engineering and implementation efforts at Nottex with expertise in CCTV integration, planning and on-site deployments.">
-        <img src="Kalyan Desetti.webp" alt="Kalyan Desetti" loading="lazy" width="140" height="140">
-      </button>
-
-      <!-- Center -->
-      <div class="home-center">
-        <h1 id="home-heading">Nottex <span class="primary-text">Security Systems</span></h1>
-        <h2>CCTV | Security Alarms | Installation & AMC Support</h2>
-        <p>Reliable security solutions for homes, businesses & industries. Professional installation, 24/7 support and yearly AMC plans.</p>
-
-        <div class="btn-row" role="group" aria-label="Primary actions">
-          <a class="cta" href="upi://pay?pa=Nottex@upi&pn=Nottex%20Security&am=1" aria-label="Pay Online / UPI">💳 Pay Online / UPI</a>
-          <a class="secondary" href="https://wa.me/919502424546" rel="noopener noreferrer" aria-label="Chat on WhatsApp">💬 Chat on WhatsApp</a>
-        </div>
-
-        <div class="home-badges" aria-hidden="true">
-          <span class="badge">🛡 Trusted by homes</span>
-          <span class="badge">🎥 4K CCTV options</span>
-          <span class="badge">🕑 24/7 Support</span>
-        </div>
-      </div>
-
-      <!-- Right Founder -->
-      <button class="avatar-btn" id="lenin-btn" aria-label="Lenin Desetti — Technical Engineer and Co-Founder" data-name="Lenin Desetti" data-role="Technical Engineer & Co-Founder" data-img="Lenin Desetti.webp" data-bio="Lenin focuses on systems and network design, ensuring secure, resilient and well-monitored installations for clients.">
-        <img src="Lenin Desetti.webp" alt="Lenin Desetti" loading="lazy" width="140" height="140">
-      </button>
-    </section>
-
-    <!-- SERVICES -->
-    <section id="services" class="section" aria-labelledby="services-heading">
-      <h2 id="services-heading">Our Services</h2>
-      <div class="cards" role="list">
-        <div class="card" role="listitem">
-          <h3>CCTV Installation & Maintenance</h3>
-          <p>Installation of high-resolution cameras, DVR/NVR setup, remote monitoring and yearly AMC plans.</p>
-        </div>
-        <div class="card" role="listitem">
-          <h3>Security Alarm Systems</h3>
-          <p>Intrusion alarms, door sensors, panic buttons, and alarm maintenance.</p>
-        </div>
-        <div class="card" role="listitem">
-          <h3>Network & Systems</h3>
-          <p>Network design, cabling, PoE switches, and secure remote access for surveillance systems.</p>
-        </div>
-        <div class="card" role="listitem">
-          <h3>On-Site Support & AMC</h3>
-          <p>Scheduled maintenance, priority support, and spare-part replacements under AMC.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- GALLERY -->
-    <section id="gallery" class="section" aria-labelledby="gallery-heading">
-      <h2 id="gallery-heading">Installation & Product Gallery</h2>
-      <div class="gallery" role="list">
-        <img src="image1.webp" alt="CCTV Installation Example" tabindex="0" loading="lazy" onclick="openImageModal(this.src,this.alt)">
-        <img src="image2.webp" alt="Security Alarm System" tabindex="0" loading="lazy" onclick="openImageModal(this.src,this.alt)">
-        <img src="image3.webp" alt="Professional Installation Site" tabindex="0" loading="lazy" onclick="openImageModal(this.src,this.alt)">
-        <img src="image4.webp" alt="AMC Service Checkup" tabindex="0" loading="lazy" onclick="openImageModal(this.src,this.alt)">
-        <img src="image1.webp" alt="CCTV Installation Example" tabindex="0" loading="lazy" onclick="openImageModal(this.src,this.alt)">
-        <img src="image2.webp" alt="Security Alarm System" tabindex="0" loading="lazy" onclick="openImageModal(this.src,this.alt)">
-      </div>
-    </section>
-
-    <!-- REVIEWS in page -->
-    <section id="reviews" class="section" aria-labelledby="reviews-heading">
-      <h2 id="reviews-heading">Customer Reviews ⭐⭐⭐⭐⭐</h2>
-      <div class="review-track" aria-hidden="true">
-        <div class="card"><strong>Praveen</strong><div>"Excellent installation & fast support!"</div></div>
-        <div class="card"><strong>Ramesh</strong><div>"Quality cameras & good AMC support."</div></div>
-        <div class="card"><strong>Anusha</strong><div>"Professional and reasonable pricing."</div></div>
-      </div>
-    </section>
-
-    <!-- CONTACT -->
-    <section id="contact" class="section" aria-labelledby="contact-heading">
-      <h2 id="contact-heading">Contact Us</h2>
-      <div class="contact-grid">
-        <div class="contact-list">
-          <p><strong>Phone:</strong> <a href="tel:+919502424546">+91 95024 24546</a>, <a href="tel:+919666187717">+91 96661 87717</a></p>
-          <p><strong>Email:</strong> <a href="mailto:info@nottex.in">info@nottex.in</a></p>
-          <p><strong>Location:</strong> OU Colony, RL Nagar, Rampally, <strong>Hyderabad, Telangana</strong></p>
-          <p>Office hours: Mon–Sat, 9:00 AM – 6:00 PM</p>
-        </div>
-        <div>
-          <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18..." loading="lazy" title="Company Location on Google Maps" style="width:100%;height:220px;"></iframe>
-        </div>
-      </div>
-    </section>
-
-    <!-- CLIENTS (in page) -->
-    <section id="clients" class="section" aria-labelledby="clients-heading">
-      <h2 id="clients-heading">Our Valued Clients</h2>
-      <div class="clients-grid" style="display:flex;gap:18px;justify-content:center;align-items:center;flex-wrap:wrap">
-        <div class="client-logo" aria-hidden="true"><span style="font-size:36px">🛒</span><div style="font-weight:800">D-Mart</div></div>
-        <div class="client-logo" aria-hidden="true"><span style="font-size:36px">🏢</span><div style="font-weight:800">Company B</div></div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- Modal: used for both founder profiles and gallery images -->
-  <div id="modal" class="modal" role="dialog" aria-hidden="true" aria-modal="true" aria-label="Profile or Image dialog">
-    <button class="modal-close" id="modal-close" aria-label="Close dialog">✕</button>
-    <div class="modal-card" role="document" aria-live="polite">
-      <div class="modal-media" id="modal-media">
-        <img id="modal-img" src="" alt="">
-      </div>
-      <div class="modal-body">
-        <div>
-          <div class="modal-title" id="modal-title">Name</div>
-          <div class="modal-role" id="modal-role">Role</div>
-          <div class="modal-bio" id="modal-bio">Short bio or caption goes here.</div>
-        </div>
-        <div class="modal-actions" id="modal-actions">
-          <a id="action-call" class="action-btn action-call" href="#" role="button" rel="noopener noreferrer">📞 Call</a>
-          <a id="action-wa" class="action-btn action-wa" href="#" role="button" rel="noopener noreferrer">💬 WhatsApp</a>
-          <a id="action-mail" class="action-btn action-mail" href="#" role="button" rel="noopener noreferrer">✉️ Email</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Floating Reviews (auto-rotating) -->
-  <div class="floating-reviews" aria-live="polite" aria-atomic="true">
-    <h4>Customer Reviews</h4>
-    <div class="review-rotator" id="review-rotator" aria-hidden="false">
-      <div class="rev active">"Excellent installation & fast support!" — Praveen</div>
-      <div class="rev">"Quality cameras & good AMC support." — Ramesh</div>
-      <div class="rev">"Professional and reasonable pricing." — Anusha</div>
-    </div>
-    <div class="review-dots" id="review-dots" aria-hidden="true">
-      <button aria-label="Review 1" class="dot active"></button>
-      <button aria-label="Review 2" class="dot"></button>
-      <button aria-label="Review 3" class="dot"></button>
-    </div>
-  </div>
-
-  <!-- Floating Clients (icon + text slideshow) -->
-  <div class="floating-clients" aria-hidden="false" aria-live="polite">
-    <div class="clients-track" id="clients-track" role="region" aria-label="Client showcase">
-      <div class="client-item active"><span class="client-icon">🏢</span><span class="client-name">Corporate</span></div>
-      <div class="client-item"><span class="client-icon">🛒</span><span class="client-name">Retail</span></div>
-      <div class="client-item"><span class="client-icon">🏬</span><span class="client-name">Malls</span></div>
-      <div class="client-item"><span class="client-icon">🏗️</span><span class="client-name">Apartments</span></div>
-    </div>
-  </div>
-
-  <!-- Floating WhatsApp -->
-  <a class="whatsapp-fab" href="https://wa.me/919502424546" rel="noopener noreferrer">💬 WhatsApp</a>
-
-  <!-- Footer -->
-  <footer role="contentinfo">
-    <p style="margin:0">© <span id="current-year">2025</span> Nottex Security Systems | All Rights Reserved</p>
-    <div style="margin-top:8px">
-      <a href="#" rel="noopener noreferrer" style="margin-right:8px">🌐</a>
-      <a href="#" rel="noopener noreferrer" style="margin-right:8px">📘</a>
-      <a href="#" rel="noopener noreferrer">📸</a>
-    </div>
-  </footer>
-
-<script>
-/* =========================
-   Utilities & state
-   ========================= */
-(function(){
-  // Elements
-  const navbar = document.querySelector('.nav-inner');
-  const hamburger = document.getElementById('hamburger');
-  const mobileMenu = document.getElementById('mobileMenu');
-  const kalyanBtn = document.getElementById('kalyan-btn');
-  const leninBtn  = document.getElementById('lenin-btn');
-  const modal = document.getElementById('modal');
-  const modalImg = document.getElementById('modal-img');
-  const modalTitle = document.getElementById('modal-title');
-  const modalRole = document.getElementById('modal-role');
-  const modalBio = document.getElementById('modal-bio');
-  const actionCall = document.getElementById('action-call');
-  const actionWa = document.getElementById('action-wa');
-  const actionMail = document.getElementById('action-mail');
-  const modalClose = document.getElementById('modal-close');
-
-  // Sticky nav shadow on scroll
-  function onScroll() {
-    navbar.classList.toggle('scrolled', window.scrollY > 48);
-  }
-  window.addEventListener('scroll', onScroll, {passive:true});
-  onScroll();
-
-  // Mobile menu toggle
-  hamburger.addEventListener('click', ()=>{
-    const open = hamburger.getAttribute('aria-expanded') === 'true';
-    hamburger.setAttribute('aria-expanded', String(!open));
-    if(open){
-      mobileMenu.setAttribute('aria-hidden','true');
-      mobileMenu.style.display = 'none';
-    } else {
-      mobileMenu.setAttribute('aria-hidden','false');
-      mobileMenu.style.display = 'block';
-    }
-  });
-
-  // Open modal helper
-  function openProfileModal({img, name, role, bio, phone, wa, mail}) {
-    // show modal
-    modalImg.src = img || '';
-    modalImg.alt = name || '';
-    modalTitle.textContent = name || '';
-    modalRole.textContent = role || '';
-    modalBio.textContent = bio || '';
-    // actions
-    const tel = phone || '+919502424546';
-    const waLink = wa || `https://wa.me/919502424546?text=Hi%20${encodeURIComponent(name||'')}`;
-    const mailto = mail || 'mailto:info@nottex.in';
-    if(actionCall && actionWa && actionMail){
-      actionCall.href = `tel:${tel}`;
-      actionCall.setAttribute('aria-label', 'Call ' + (name||''));
-      actionWa.href = waLink;
-      actionMail.href = mailto;
-      actionCall.style.display = actionWa.style.display = actionMail.style.display = '';
-    }
-    modal.setAttribute('aria-hidden','false');
-    // trap focus simply
-    if(modalClose) modalClose.focus();
-    document.body.style.overflow = 'hidden';
-  }
-
-  function closeModal(){
-    modal.setAttribute('aria-hidden','true');
-    modalImg.src = '';
-    modalTitle.textContent = '';
-    modalRole.textContent = '';
-    modalBio.textContent = '';
-    document.body.style.overflow = '';
-  }
-
-  // Wire founder buttons to open profile modal (with data attributes)
-  [kalyanBtn, leninBtn].forEach(btn=>{
-    if(!btn) return;
-    btn.addEventListener('click',()=> {
-      openProfileModal({
-        img: btn.dataset.img,
-        name: btn.dataset.name,
-        role: btn.dataset.role,
-        bio: btn.dataset.bio
-      });
-    });
-    btn.addEventListener('keydown',(e)=>{
-      if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); btn.click(); }
-    });
-  });
-
-  // Gallery images open modal as image-only
-  document.querySelectorAll('.gallery img').forEach(img=>{
-    img.addEventListener('click', ()=> {
-      openProfileModal({
-        img: img.src,
-        name: img.alt || 'Image',
-        role: '',
-        bio: ''
-      });
-      // hide actions for pure images
-      if(actionCall && actionWa && actionMail){
-        actionCall.style.display = actionWa.style.display = actionMail.style.display = 'none';
-      }
-    });
-    img.addEventListener('keydown',(e)=>{ if(e.key==='Enter' || e.key===' ') { e.preventDefault(); img.click(); } });
-  });
-
-  // modal close handlers
-  if(modalClose){
-    modalClose.addEventListener('click', closeModal);
-    modal.addEventListener('click', (e)=>{
-      if(e.target === modal) closeModal();
-    });
-    document.addEventListener('keydown', (e)=>{
-      if(e.key === 'Escape' && modal.getAttribute('aria-hidden') === 'false') closeModal();
-    });
-  }
-
-  // Intersection observer to toggle active nav link
-  const sections = document.querySelectorAll('main section[id]');
-  const navLinks = document.querySelectorAll('nav .menu a');
-  const io = new IntersectionObserver(entries=>{
-    entries.forEach(en=>{
-      if(en.isIntersecting){
-        navLinks.forEach(a=>a.classList.remove('active'));
-        const id = en.target.id;
-        const target = document.querySelector(`nav .menu a[href="#${id}"]`);
-        if(target) target.classList.add('active');
-      }
-    });
-  }, {root:null, rootMargin:'0px 0px -50% 0px', threshold:0});
-  sections.forEach(s=>io.observe(s));
-
-  // Update footer year
-  const yel = document.getElementById('current-year');
-  if(yel) yel.textContent = new Date().getFullYear();
-
-  // Entrance animations (respect reduced motion)
-  if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
-    const k = kalyanBtn, l = leninBtn, c = document.querySelector('.home-center');
-    if(k){ k.style.transform = 'translateX(-20px)'; k.style.opacity = '0'; setTimeout(()=>{ k.style.transition='transform .8s cubic-bezier(.2,.9,.3,1),opacity .8s'; k.style.transform='translateX(0)'; k.style.opacity='1'; }, 180); }
-    if(l){ l.style.transform = 'translateX(20px)'; l.style.opacity = '0'; setTimeout(()=>{ l.style.transition='transform .8s cubic-bezier(.2,.9,.3,1),opacity .8s'; l.style.transform='translateX(0)'; l.style.opacity='1'; }, 320); }
-    if(c){ c.style.transform = 'translateY(12px)'; c.style.opacity = '0'; setTimeout(()=>{ c.style.transition='transform .8s cubic-bezier(.2,.9,.3,1),opacity .8s'; c.style.transform='translateY(0)'; c.style.opacity='1'; }, 260); }
-  }
-
-  // -------------------------
-  // Review rotator (auto-rotate)
-  // -------------------------
-  const reviewRotator = document.getElementById('review-rotator');
-  const reviewDots = document.getElementById('review-dots');
-  if(reviewRotator && reviewDots){
-    const revs = Array.from(reviewRotator.querySelectorAll('.rev'));
-    const dots = Array.from(reviewDots.querySelectorAll('button'));
-    let rIdx = 0;
-    function showReview(i){
-      revs.forEach((el, idx)=> el.classList.toggle('active', idx===i));
-      dots.forEach((d, idx)=> d.classList.toggle('active', idx===i));
-      rIdx = i;
-    }
-    // dot controls
-    dots.forEach((d, idx)=> d.addEventListener('click', ()=> showReview(idx)));
-    // auto rotate every 4s
-    let revTimer = setInterval(()=> {
-      showReview((rIdx+1) % revs.length);
-    }, 4000);
-    // pause on hover (desktop)
-    reviewRotator.addEventListener('mouseenter', ()=> clearInterval(revTimer));
-    reviewRotator.addEventListener('mouseleave', ()=> { revTimer = setInterval(()=> showReview((rIdx+1) % revs.length), 4000); });
-  }
-
-  // -------------------------
-  // Clients slideshow (icon + text) — vertical rotate every 3.2s
-  // -------------------------
-  const clientsTrack = document.getElementById('clients-track');
-  if(clientsTrack){
-    const items = Array.from(clientsTrack.querySelectorAll('.client-item'));
-    let cIdx = 0;
-    function showClient(i){
-      items.forEach((el, idx)=> el.classList.toggle('active', idx===i));
-      cIdx = i;
-    }
-    let clientTimer = setInterval(()=> {
-      showClient((cIdx+1) % items.length);
-    }, 3200);
-    clientsTrack.addEventListener('mouseenter', ()=> clearInterval(clientTimer));
-    clientsTrack.addEventListener('mouseleave', ()=> { clientTimer = setInterval(()=> showClient((cIdx+1) % items.length), 3200); });
-  }
-
-  // Expose for debugging if needed
-  window.openProfileModal = openProfileModal;
-
-})();
-</script>
-</body>
-</html>
+</body></html>
